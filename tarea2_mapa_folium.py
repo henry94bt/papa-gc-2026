@@ -55,7 +55,7 @@ print(f"  Agenda: {len(gdf_agenda)} · Cortes: {len(gdf_cortes)} · "
 # ─────────────────────────────────────────────────────────────────────────────
 
 mapa = folium.Map(location=[28.10, -15.80], zoom_start=9,
-                  tiles="CartoDB positron", prefer_canvas=True)
+                  tiles="OpenStreetMap", prefer_canvas=True)
 
 COLOR_IMPACTO = {"Alto": "#E24B4A", "Medio": "#EF9F27", "Bajo": "#639922"}
 EVENTOS_TENERIFE = ("A06", "A07", "A08", "A09", "A10")
